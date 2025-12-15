@@ -1,11 +1,11 @@
 {
-  "name": "linkedin-mcp-server",
+  "name": "@iflow-mcp/linkedin-mcp-server",
   "version": "0.1.0",
   "description": "MCP server for interacting with Linkedin Marketing API",
-  "private": true,
   "type": "module",
   "bin": {
-    "linkedin-mcp-server": "./build/index.js"
+    "linkedin-mcp-server": "./build/index.js",
+    "linkedin-mcp-server-stdio": "./build/index-stdio.js"
   },
   "files": [
     "build"
